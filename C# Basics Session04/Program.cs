@@ -17,13 +17,26 @@
             //Console.WriteLine(shelfCopies[1,0]);
             #endregion
             #region question 3
-            PrintWelcomeMessage();
+            //PrintWelcomeMessage();
             #endregion
+            #region question 4
+            Console.WriteLine(PrintBookTitle("clean code"));
+            #endregion
+
+
+
+
+
         }
 
         public static void PrintWelcomeMessage()
         {
             Console.WriteLine("Welcome to the Library!");
+        }
+        public static string PrintBookTitle(string title) // "clean code"
+        {
+            string sentence = $"Book title : {title}";
+            return sentence;
         }
     }
 }
