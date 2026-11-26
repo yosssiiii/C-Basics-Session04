@@ -9,13 +9,21 @@
             //Console.WriteLine(prices[1]); 
             #endregion
             #region question 2
-            int[,] shelfCopies = new int[2, 2]
-            {
-                {3,5 },
-                {1,4 },
-            };
-            Console.WriteLine(shelfCopies[1,0]);
+            //int[,] shelfCopies = new int[2, 2]
+            //{
+            //    {3,5 },
+            //    {1,4 },
+            //};
+            //Console.WriteLine(shelfCopies[1,0]);
             #endregion
+            #region question 3
+            PrintWelcomeMessage();
+            #endregion
+        }
+
+        public static void PrintWelcomeMessage()
+        {
+            Console.WriteLine("Welcome to the Library!");
         }
     }
 }
