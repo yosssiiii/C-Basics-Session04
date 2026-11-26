@@ -20,7 +20,11 @@
             //PrintWelcomeMessage();
             #endregion
             #region question 4
-            Console.WriteLine(PrintBookTitle("clean code"));
+            //Console.WriteLine(PrintBookTitle("clean code"));
+            #endregion
+            #region question 5
+            Console.WriteLine(AddBonusPages(400));
+            // expect to see 450 because addbonuspages add 50 pages to the input 
             #endregion
 
 
@@ -37,6 +41,11 @@
         {
             string sentence = $"Book title : {title}";
             return sentence;
+        }
+        public static int AddBonusPages(int pages)
+        {
+            int afterward = pages + 50;
+            return afterward;
         }
     }
 }
