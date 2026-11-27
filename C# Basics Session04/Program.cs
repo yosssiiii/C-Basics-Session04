@@ -29,11 +29,17 @@ namespace C__Basics_Session04
             // expect to see 450 because addbonuspages add 50 pages to the input 
             #endregion
             #region question 6
-            double[] prices = { 25.5, 40.0 };
-            Console.WriteLine($"before calling method {prices[0]}");
-            ApplyDiscount(prices);
-            Console.WriteLine($"after calling method {prices[0]}");
-            //expect to see 20.5 because method changes in reference (original value)
+            //double[] prices = { 25.5, 40.0 };
+            //Console.WriteLine($"before calling method {prices[0]}");
+            //ApplyDiscount(prices);
+            //Console.WriteLine($"after calling method {prices[0]}");
+            ////expect to see 20.5 because method changes in reference (original value)
+            #endregion
+            #region question 7
+            int pages = 400;
+            Console.WriteLine($"before calling method {pages}");
+            AddBonusPages(ref pages);
+            Console.WriteLine($"after calling method {pages}");
             #endregion
 
 
@@ -51,16 +57,26 @@ namespace C__Basics_Session04
             string sentence = $"Book title : {title}";
             return sentence;
         }
+        #region question 5 
         public static int AddBonusPages(int pages)
         {
             int afterward = pages + 50;
             return afterward;
         }
+        #endregion
         #region question 6
         public static void ApplyDiscount(double[] prices)
         {
             prices[0] -= 5;
         }
         #endregion
+        #region question 7 
+        public static void AddBonusPages(ref int pages)
+        {
+            pages = pages + 50;  // can be written : pages += 50;
+            
+        }
+        #endregion
+
     }
 }
