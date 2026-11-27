@@ -36,13 +36,20 @@ namespace C__Basics_Session04
             ////expect to see 20.5 because method changes in reference (original value)
             #endregion
             #region question 7
-            int pages = 400;
-            Console.WriteLine($"before calling method {pages}");
-            AddBonusPages(ref pages);
-            Console.WriteLine($"after calling method {pages}");
+            //int pages = 400;
+            //Console.WriteLine($"before calling method {pages}");
+            //AddBonusPages(ref pages);
+            //Console.WriteLine($"after calling method {pages}");
             #endregion
-
-
+            #region question 8
+            double[] prices = { 25.5, 40.0 ,30.0 };
+            ReplaceArray(ref prices);
+            foreach (double value in prices)
+            {
+                Console.WriteLine(value);
+            }
+            Console.WriteLine(prices.Length);
+            #endregion
 
 
 
@@ -75,6 +82,14 @@ namespace C__Basics_Session04
         {
             pages = pages + 50;  // can be written : pages += 50;
             
+        }
+        #endregion
+        #region question 8
+        public static void ReplaceArray(ref double[] prices)
+        {
+            prices = new double[] { 10.0, 12.5, 15.0 };
+
+
         }
         #endregion
 
