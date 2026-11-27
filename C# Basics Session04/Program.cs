@@ -42,15 +42,21 @@ namespace C__Basics_Session04
             //Console.WriteLine($"after calling method {pages}");
             #endregion
             #region question 8
-            double[] prices = { 25.5, 40.0 ,30.0 };
-            ReplaceArray(ref prices);
-            foreach (double value in prices)
-            {
-                Console.WriteLine(value);
-            }
-            Console.WriteLine(prices.Length);
+            //double[] prices = { 25.5, 40.0 ,30.0 };
+            //ReplaceArray(ref prices);
+            //foreach (double value in prices)
+            //{
+            //    Console.WriteLine(value);
+            //}
+            //Console.WriteLine(prices.Length);
             #endregion
-
+            #region question 9
+            double price;
+            if (TryGetPrice("Clean Code", out price))
+            {
+                Console.WriteLine(price);
+            }
+            #endregion
 
 
         }
@@ -90,6 +96,20 @@ namespace C__Basics_Session04
             prices = new double[] { 10.0, 12.5, 15.0 };
 
 
+        }
+        #endregion
+        #region question 9
+        public static bool TryGetPrice(string title, out double price)
+        {
+            if (title == "Clean Code")
+            {
+                price = 25.5;
+                return true;
+            }else
+            {
+                price = 0;
+                return false;
+            }
         }
         #endregion
 
