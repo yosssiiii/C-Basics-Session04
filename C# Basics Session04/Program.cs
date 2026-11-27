@@ -1,4 +1,6 @@
-﻿namespace C__Basics_Session04
+﻿using System.Runtime.CompilerServices;
+
+namespace C__Basics_Session04
 {
     internal class Program
     {
@@ -23,8 +25,15 @@
             //Console.WriteLine(PrintBookTitle("clean code"));
             #endregion
             #region question 5
-            Console.WriteLine(AddBonusPages(400));
+            //Console.WriteLine(AddBonusPages(400));
             // expect to see 450 because addbonuspages add 50 pages to the input 
+            #endregion
+            #region question 6
+            double[] prices = { 25.5, 40.0 };
+            Console.WriteLine($"before calling method {prices[0]}");
+            ApplyDiscount(prices);
+            Console.WriteLine($"after calling method {prices[0]}");
+            //expect to see 20.5 because method changes in reference (original value)
             #endregion
 
 
@@ -47,5 +56,11 @@
             int afterward = pages + 50;
             return afterward;
         }
+        #region question 6
+        public static void ApplyDiscount(double[] prices)
+        {
+            prices[0] -= 5;
+        }
+        #endregion
     }
 }
