@@ -51,13 +51,16 @@ namespace C__Basics_Session04
             //Console.WriteLine(prices.Length);
             #endregion
             #region question 9
-            double price;
-            if (TryGetPrice("Clean Code", out price))
-            {
-                Console.WriteLine(price);
-            }
+            //double price;
+            //if (TryGetPrice("Clean Code", out price))
+            //{
+            //    Console.WriteLine(price);
+            //}
             #endregion
-
+            #region question 10
+            PrintBookInfo("c# book");
+            PrintBookInfo("C# ", 450);
+            #endregion
 
         }
 
@@ -112,6 +115,11 @@ namespace C__Basics_Session04
             }
         }
         #endregion
-
+        #region question 10
+        public static void PrintBookInfo(string title, int pages = 300)
+        {
+            Console.WriteLine($"Title: {title}, Pages: {pages}");
+        }
+        #endregion
     }
 }
