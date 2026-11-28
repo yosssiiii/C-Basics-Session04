@@ -62,7 +62,10 @@ namespace C__Basics_Session04
             //PrintBookInfo("C# ", 450);
             #endregion
             #region question 11
-            PrintBookInfo(pages: 450, title: "C# ");
+            //PrintBookInfo(pages: 450, title: "C# ");
+            #endregion
+            #region question 12
+            PrintAllTitles("first", "second", "third");
             #endregion
         }
 
@@ -121,6 +124,13 @@ namespace C__Basics_Session04
         public static void PrintBookInfo(string title, int pages = 300)
         {
             Console.WriteLine($"Title: {title}, Pages: {pages}");
+        }
+        #endregion
+        #region question 11
+        public static void PrintAllTitles(params string[] titles)
+        {
+            foreach (string title in titles)
+                Console.WriteLine(title);
         }
         #endregion
 
